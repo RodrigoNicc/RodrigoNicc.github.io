@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rodrigo Avendaño — Datos, IA aplicada y criterio editorial</title>
+  <meta name="description" content="Web personal de Rodrigo Avendaño. Muestras de análisis de datos públicos, proyectos con automatización e IA aplicada, y trayectoria en gestión bancaria, Ciencia Política e investigación.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido principal</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#inicio">rodrigoaven.me</a>
+
+      <button
+        class="nav-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="site-nav"
+        aria-label="Abrir menú de navegación"
+      >
+        <span class="nav-toggle-icon" aria-hidden="true">
+          <span></span>
+          <span></span>
+          <span></span>
+        </span>
+        <span>Menú</span>
+      </button>
+
+      <nav id="site-nav" class="site-nav" aria-label="Navegación principal">
+        <a href="#analisis">Análisis</a>
+        <a href="#proyectos">Proyectos</a>
+        <a href="#trayectoria">Trayectoria</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <!-- 1. Hero -->
+    <section id="inicio" class="hero">
+      <div class="container">
+        <p class="eyebrow">Córdoba, Argentina · Datos, IA aplicada y criterio editorial</p>
+        <h1>Rodrigo Avendaño</h1>
+        <p class="hero-lead">
+          Estudiante avanzado de Ciencia Política (UNVM), investigador en Filosofía de la Tecnología e IA (UNC) y más de 4 años en gestión bancaria de mora y refinanciación. No soy programador tradicional: orquesto flujos asistidos por IA, analizo datos y aplico revisión humana para convertir información compleja en procesos claros y trazables.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn--primary" href="#analisis">Ver análisis</a>
+          <a class="btn btn--secondary" href="#proyectos">Proyectos</a>
+          <a class="btn btn--secondary" href="#contacto">Contacto</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Muestras de análisis de datos -->
+    <section id="analisis" class="section" aria-labelledby="titulo-analisis">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-index">01 · Cuaderno</span>
+          <h2 id="titulo-analisis">Muestras de análisis de datos</h2>
+          <p class="section-intro">
+            En esta sección voy publicando cruces y lecturas propias sobre datos públicos y webs, siempre documentando fuentes, proceso y revisión manual para que cada conclusión pueda verificarse paso a paso.
+          </p>
+        </div>
+
+        <div class="card-grid">
+          <article class="card">
+            <div class="card-meta">
+              <span class="card-ref">Muestra 01</span>
+              <span class="badge">Próximamente</span>
+            </div>
+            <h3>Título del primer análisis de datos</h3>
+            <p>
+              Espacio reservado para la primera lectura documentada sobre fuentes públicas o registros web, con tabla resumen, visualización y notas de revisión manual.
+            </p>
+            <div class="card-footer">
+              <a class="card-link" href="analisis/plantilla.html">Ver estructura de plantilla →</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-meta">
+              <span class="card-ref">Muestra 02</span>
+              <span class="badge">Próximamente</span>
+            </div>
+            <h3>Título del segundo análisis de datos</h3>
+            <p>
+              Espacio reservado para un segundo cruce editorial y cuantitativo, replicando la misma ficha de fuentes, metodología, límites y verificación humana.
+            </p>
+            <div class="card-footer">
+              <a class="card-link" href="analisis/plantilla.html">Ver estructura de plantilla →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Proyectos y automatizaciones -->
+    <section id="proyectos" class="section" aria-labelledby="titulo-proyectos">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-index">02 · Laboratorio</span>
+          <h2 id="titulo-proyectos">Proyectos y automatizaciones</h2>
+          <p class="section-intro">
+            Iniciativas propias y prototipos de trabajo donde combino APIs, flujos asistidos por IA y control editorial humano.
+          </p>
+        </div>
+
+        <div class="card-grid">
+          <article class="card">
+            <div class="card-meta">
+              <span class="card-ref">Proyecto</span>
+              <span class="badge badge--accent">En preparación / ajuste</span>
+            </div>
+            <h3>ElPulso.ar</h3>
+            <p>
+              Observatorio de agenda política argentina con recolección y síntesis automatizada mediante APIs, archivos JSON y GitHub Actions.
+            </p>
+            <div class="card-footer">
+              <a class="card-link" href="https://elpulso.ar" target="_blank" rel="noopener noreferrer">Visitar elpulso.ar ↗</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-meta">
+              <span class="card-ref">Flujo</span>
+              <span class="badge">Prototipo</span>
+            </div>
+            <h3>Flujo de curación de textos</h3>
+            <p>
+              Esquema estructurado en etapas con revisión humana obligatoria para organizar textos, verificar citas y registrar incidencias antes de publicar.
+            </p>
+            <div class="card-footer">
+              <span class="card-ref">Documentación interna en edición</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Trayectoria y formación -->
+    <section id="trayectoria" class="section" aria-labelledby="titulo-trayectoria">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-index">03 · Recorrido</span>
+          <h2 id="titulo-trayectoria">Trayectoria y formación</h2>
+        </div>
+
+        <div class="timeline-grid">
+          <div>
+            <h3 class="timeline-group-title">Experiencia</h3>
+            <ul class="entry-list">
+              <li class="entry">
+                <p class="entry-title">Gestión Bancaria de Mora y Refinanciación</p>
+                <span class="entry-meta">2022 – Actualidad</span>
+                <p>
+                  Manejo de cartera, simulaciones de planes de pago, información sensible y seguimiento de métricas operativas en Excel y Power BI.
+                </p>
+              </li>
+              <li class="entry">
+                <p class="entry-title">FC Gráfica</p>
+                <span class="entry-meta">2016 – 2022 · Propietario y fundador</span>
+                <p>
+                  Gestión comercial integral, armado y supervisión de diseños gráficos y coordinación de producción.
+                </p>
+              </li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 class="timeline-group-title">Formación y distinciones</h3>
+            <ul class="entry-list">
+              <li class="entry">
+                <p class="entry-title">Licenciatura en Ciencia Política</p>
+                <span class="entry-meta">UNVM — Etapa final, tesis en curso</span>
+                <p>
+                  Ayudantías en Teoría Política I, II y III; participación en congresos. Enfoque en filosofía política, IA y neurociencia.
+                </p>
+              </li>
+              <li class="entry">
+                <p class="entry-title">Investigación en Filosofía de la Tecnología e IA</p>
+                <span class="entry-meta">UNC</span>
+                <p>
+                  Participación en grupos de investigación; ponente en CONECSO 2025.
+                </p>
+              </li>
+              <li class="entry">
+                <p class="entry-title">1.º Puesto — Maratón de Datos 2021</p>
+                <span class="entry-meta">Legislatura de Córdoba</span>
+              </li>
+              <li class="entry">
+                <p class="entry-title">Formación en datos</p>
+                <span class="entry-meta">CoderHouse · Universidad Blas Pascal</span>
+                <p>
+                  Data Analytics (CoderHouse) y Análisis de Datos e IoT (Universidad Blas Pascal).
+                </p>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Contacto -->
+    <section id="contacto" class="section" aria-labelledby="titulo-contacto">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-index">04 · Conversar</span>
+          <h2 id="titulo-contacto">Contacto</h2>
+          <p class="section-intro">
+            Para consultas sobre análisis de datos, colaboración en proyectos o intercambio editorial, podés escribirme por formulario o directamente por correo.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- PEGAR AQUÍ LA URL REAL DE PAGECLIP (reemplazar TU_API_KEY por tu clave de Pageclip) -->
+          <form class="contact-form" action="https://send.pageclip.co/TU_API_KEY/contacto" method="post">
+            <div class="form-field">
+              <label for="contacto-nombre">Nombre</label>
+              <input id="contacto-nombre" name="nombre" type="text" autocomplete="name" required>
+            </div>
+
+            <div class="form-field">
+              <label for="contacto-email">Email</label>
+              <input id="contacto-email" name="email" type="email" autocomplete="email" required>
+            </div>
+
+            <div class="form-field">
+              <label for="contacto-mensaje">Mensaje</label>
+              <textarea id="contacto-mensaje" name="mensaje" rows="5" required></textarea>
+            </div>
+
+            <button class="btn btn--primary" type="submit">Enviar</button>
+          </form>
+
+          <aside class="contact-aside" aria-label="Enlaces directos">
+            <h3>Enlaces directos</h3>
+            <ul class="contact-links">
+              <li>
+                <span class="contact-link-label">Email</span>
+                <a href="mailto:rodrigoavendanio@gmail.com">rodrigoavendanio@gmail.com</a>
+              </li>
+              <li>
+                <span class="contact-link-label">LinkedIn</span>
+                <!-- PEGAR URL LINKEDIN -->
+                <a href="#">linkedin.com/in/...</a>
+              </li>
+              <li>
+                <span class="contact-link-label">GitHub</span>
+                <!-- PEGAR URL GITHUB -->
+                <a href="#">github.com/...</a>
+              </li>
+            </ul>
+            <p class="contact-note">
+              Respondo consultas con revisión manual. Si el asunto incluye datos públicos o documentación, podés sumar el enlace en el mensaje.
+            </p>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 6. Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>
+        Nota editorial: las muestras de análisis representan ejercicios y lecturas documentadas sobre fuentes abiertas; los prototipos reflejan esquemas de trabajo en prueba; y los proyectos marcados en preparación o ajuste pueden cambiar de alcance o formato.
+      </p>
+      <p>
+        Privacidad: este es un sitio estático sin cookies, sin analítica de terceros ni rastreadores activos.
+      </p>
+      <p class="footer-meta">rodrigoaven.me · Córdoba, Argentina</p>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      document.documentElement.classList.add('has-js');
+      var toggle = document.querySelector('.nav-toggle');
+      var nav = document.getElementById('site-nav');
+      if (!toggle || !nav) return;
+
+      function setOpen(open) {
+        toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+        toggle.setAttribute('aria-label', open ? 'Cerrar menú de navegación' : 'Abrir menú de navegación');
+        nav.setAttribute('data-open', open ? 'true' : 'false');
+      }
+
+      toggle.addEventListener('click', function () {
+        var isOpen = toggle.getAttribute('aria-expanded') === 'true';
+        setOpen(!isOpen);
+      });
+
+      nav.addEventListener('click', function (event) {
+        if (event.target.tagName === 'A') setOpen(false);
+      });
+
+      document.addEventListener('keydown', function (event) {
+        if (event.key === 'Escape' && toggle.getAttribute('aria-expanded') === 'true') {
+          setOpen(false);
+          toggle.focus();
+        }
+      });
+
+      window.addEventListener('resize', function () {
+        if (window.innerWidth > 720 && toggle.getAttribute('aria-expanded') === 'true') {
+          setOpen(false);
+        }
+      });
+    })();
+  </script>
+</body>
+</html>

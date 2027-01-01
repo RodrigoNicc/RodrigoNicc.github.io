@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Plantilla de análisis — Rodrigo Avendaño</title>
+  <meta name="description" content="Plantilla reutilizable para publicar muestras de análisis de datos con fuentes, tabla, gráfico, proceso y revisión manual.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido principal</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="back-link" href="../index.html">← Volver al inicio</a>
+      <a class="brand" href="../index.html">rodrigoaven.me</a>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <article class="container analysis-article">
+      <!-- Cabecera de ficha -->
+      <header class="analysis-header">
+        <span class="badge">Muestra de análisis · Plantilla</span>
+        <h1>Título del análisis de datos (reemplazar)</h1>
+        <p class="analysis-subtitle">
+          Bajada breve de una o dos líneas explicando qué se observa, en qué período y por qué el cruce resulta relevante.
+        </p>
+
+        <dl class="analysis-meta">
+          <div>
+            <dt>Fecha de publicación</dt>
+            <dd>DD de mes de AAAA (corte de datos: DD/MM/AAAA)</dd>
+          </div>
+          <div>
+            <dt>Fuente de datos</dt>
+            <dd>Nombre del organismo, portal abierto o sitio consultado</dd>
+          </div>
+        </dl>
+
+        <ul class="tag-list" aria-label="Herramientas utilizadas">
+          <li class="tag">Excel / Power BI</li>
+          <li class="tag">JSON / CSV</li>
+          <li class="tag">Flujo asistido por IA</li>
+          <li class="tag">Revisión manual</li>
+        </ul>
+      </header>
+
+      <!-- Bloque 1: Pregunta y fuente de datos -->
+      <section class="analysis-section" aria-labelledby="bloque-1">
+        <span class="section-index">01</span>
+        <h2 id="bloque-1">Pregunta y fuente de datos</h2>
+        <p>
+          Describí en un párrafo corto la pregunta concreta que guía este análisis. Ejemplo: qué patrón aparece al comparar el indicador X entre distintos períodos o jurisdicciones durante el último año.
+        </p>
+        <p>
+          Indicá de dónde salen los datos, formato original (CSV, XLSX, API pública, relevamiento web), fecha exacta de descarga y enlace a la fuente primaria para que cualquier lector pueda replicar la consulta.
+        </p>
+        <ul class="analysis-list">
+          <li><strong>Origen:</strong> Organismo o sitio web (agregar enlace directo).</li>
+          <li><strong>Cobertura temporal:</strong> Desde MM/AAAA hasta MM/AAAA.</li>
+          <li><strong>Unidad de análisis:</strong> Registros, meses, municipios, publicaciones, etc.</li>
+        </ul>
+      </section>
+
+      <!-- Bloque 2: Hallazgo principal -->
+      <section class="analysis-section" aria-labelledby="bloque-2">
+        <span class="section-index">02</span>
+        <h2 id="bloque-2">Hallazgo principal</h2>
+        <p>
+          Resumí en lenguaje claro el resultado central antes de mostrar el detalle técnico. Evitá afirmaciones causales que los datos no sostengan y destacá si existe algún matiz importante.
+        </p>
+
+        <div class="table-wrap" role="region" aria-label="Tabla de datos de ejemplo" tabindex="0">
+          <table class="data-table">
+            <caption>Tabla 1. Resumen de ejemplo (reemplazar con cifras reales y unidad de medida)</caption>
+            <thead>
+              <tr>
+                <th scope="col">Categoría / Período</th>
+                <th scope="col" class="num">Registros</th>
+                <th scope="col" class="num">Valor base</th>
+                <th scope="col" class="num">Variación (%)</th>
+                <th scope="col">Observación</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Grupo A (ejemplo)</th>
+                <td class="num">128</td>
+                <td class="num">42,5</td>
+                <td class="num">+8,4%</td>
+                <td>Sin datos faltantes</td>
+              </tr>
+              <tr>
+                <th scope="row">Grupo B (ejemplo)</th>
+                <td class="num">94</td>
+                <td class="num">31,0</td>
+                <td class="num">-3,1%</td>
+                <td>2 registros excluidos por duplicado</td>
+              </tr>
+              <tr>
+                <th scope="row">Grupo C (ejemplo)</th>
+                <td class="num">76</td>
+                <td class="num">26,5</td>
+                <td class="num">+1,2%</td>
+                <td>Serie incompleta en último mes</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <figure class="analysis-figure">
+          <!--
+            Para insertar un gráfico real, guardalo en ../assets/img/ y reemplazá el bloque .figure-placeholder por:
+            <img src="../assets/img/nombre-del-grafico.png" alt="Descripción clara del gráfico y su tendencia principal">
+          -->
+          <div class="figure-placeholder">
+            <p>Espacio para imagen o gráfico</p>
+            <span>Guardar en <code>assets/img/</code> y reemplazar este bloque por una etiqueta <code>&lt;img&gt;</code> con texto <code>alt</code> descriptivo.</span>
+          </div>
+          <figcaption>
+            Gráfico 1. Título descriptivo de la visualización. Fuente: elaboración propia en base a [nombre de la fuente] (corte DD/MM/AAAA).
+          </figcaption>
+        </figure>
+      </section>
+
+      <!-- Bloque 3: Proceso y herramientas utilizadas -->
+      <section class="analysis-section" aria-labelledby="bloque-3">
+        <span class="section-index">03</span>
+        <h2 id="bloque-3">Proceso y herramientas utilizadas</h2>
+        <p>
+          Documentá de manera trazable qué pasos seguiste desde el archivo crudo hasta la tabla y el gráfico finales:
+        </p>
+        <ol class="analysis-list">
+          <li><strong>Extracción:</strong> cómo se descargaron o consultaron los datos originales.</li>
+          <li><strong>Limpieza y normalización:</strong> qué duplicados, formatos de fecha, codificaciones o valores nulos se corrigieron.</li>
+          <li><strong>Cruce y resumen:</strong> qué agregaciones o comparaciones se hicieron (Excel, Power BI, scripts auxiliares asistidos por IA).</li>
+          <li><strong>Edición y visualización:</strong> cómo se armó la tabla final, el gráfico y el texto de lectura.</li>
+        </ol>
+      </section>
+
+      <!-- Bloque 4: Revisión manual y límites del análisis -->
+      <section class="analysis-section" aria-labelledby="bloque-4">
+        <span class="section-index">04</span>
+        <h2 id="bloque-4">Revisión manual y límites del análisis</h2>
+        <div class="callout">
+          <p class="callout-title">Control humano y alcance</p>
+          <p>
+            Antes de publicar cada muestra, reviso manualmente los casos extremos, contrasto una muestra aleatoria contra la fuente original y registro las limitaciones del conjunto de datos.
+          </p>
+          <ul class="analysis-list">
+            <li><strong>Qué se verificó a mano:</strong> totales generales, etiquetas de categorías y 5–10 registros testigo contra el archivo de origen.</li>
+            <li><strong>Límites conocidos:</strong> vacíos temporales, cambios de criterio en la fuente o subregistro que impiden generalizar más allá de la muestra.</li>
+            <li><strong>Posibles sesgos o cautelas:</strong> aclaraciones necesarias para interpretar las cifras sin sobredimensionar los resultados.</li>
+          </ul>
+        </div>
+      </section>
+
+      <div class="article-back">
+        <a class="back-link" href="../index.html#analisis">← Volver a muestras de análisis</a>
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>
+        Nota editorial: las muestras de análisis representan ejercicios y lecturas documentadas sobre fuentes abiertas; los prototipos reflejan esquemas de trabajo en prueba; y los proyectos marcados en preparación o ajuste pueden cambiar de alcance o formato.
+      </p>
+      <p>
+        Privacidad: este es un sitio estático sin cookies, sin analítica de terceros ni rastreadores activos.
+      </p>
+      <p class="footer-meta">rodrigoaven.me · Córdoba, Argentina</p>
+    </div>
+  </footer>
+</body>
+</html>
